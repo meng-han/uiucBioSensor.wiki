@@ -11,7 +11,8 @@ GUI -> Arduino board: GUI will prepare a string that is sent to Arduino board. T
 EXP_TYPE, setting1, setting2, setting3, setting4, EXP_TYPE, setting1, setting2, setting3, setting4,...
 
 EXP_TYPE: 1 - Set Potential, 2 - LSV, 3 - OCV, 4 - LSCV
-settings:
+
+Settings:
 1 - Set Potential: there are three possible settings: Anode Potential (Voltage, double), Experiment Duration (Min, int), Time Interval for reading data (Seconds, int)
 2 - LSV: Scan Rate (mV/s, int), Maximum Anode (upper bound, Voltage, double), Minimum Anode (lower bound, Voltage, double)
 3 - OCV: Experiment Duration (Min, int), Time Interval for reading data (Seconds, int)
