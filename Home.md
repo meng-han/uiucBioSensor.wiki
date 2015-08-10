@@ -22,7 +22,9 @@ A sample string that is sent to Arduino is:
 1,-0.5,120,60,,3,120,60,,
 
 1 (experiment type 1, which is set potential on electrode 1), -0.5 (anode potential in voltage), 120 (min for experiment duration), 60 (seconds as frequency for reading data), (This is void because there are only three settings for Set Potential), 3 (experiment type 3, which is OCV on electrode 2), 120 (experiment duration in minutes), 60 (data reading frequency in seconds), (Void because there are only two settings for OCV), (void, same reason)
- 
+
+# Working Progress Demo
+[https://www.youtube.com/watch?v=f8pcowPhm8w](https://www.youtube.com/watch?v=f8pcowPhm8w)
 
 # Group Members
 1. Professor [Roland Cusick](http://cee.illinois.edu/faculty/rolandcusick)
